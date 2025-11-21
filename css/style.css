@@ -108,3 +108,11 @@ body{
     margin-left: 0; 
     margin-bottom: 2.5rem;
 }
+.attribution{
+    margin-top: 1rem;
+}
+.attribution a{
+    text-decoration: none;
+    color: var(--Purple-600);
+    font-weight: 400;
+}
